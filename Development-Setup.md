@@ -89,5 +89,5 @@ Any IDE with .NET 8 support works:
 
 ## See Also
 
-- [Architecture Overview](https://github.com/Fuggschen/DVModManager/wiki/Architecture)
-- [Contributing Guidelines](https://github.com/Fuggschen/DVModManager/wiki/Contributing)
+- [Architecture Overview](Architecture)
+- [Contributing Guidelines](Contributing)

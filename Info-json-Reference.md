@@ -34,7 +34,7 @@ Mods/
 | `EntryMethod` | string | Namespace-qualified init method for UMM |
 | `ManagerVersion` | string | Minimum UMM version. 0.27.2+ required |
 | `HomePage` | string | Web page URL. Used for Nexus update checking if it matches `nexusmods.com/derailvalley/mods/<id>`. |
-| `Repository` | string | GitHub repo URL or `repository.json` URL for update checking. See [Repository & Updates](https://github.com/Fuggschen/DVModManager/wiki/Repository-Updates). |
+| `Repository` | string | GitHub repo URL or `repository.json` URL for update checking. See [Repository & Updates](Repository-Updates). |
 
 ## Requirements Format
 
@@ -73,5 +73,5 @@ Each entry in `Requirements`:
 
 ## See Also
 
-- [Mod Compatibility](https://github.com/Fuggschen/DVModManager/wiki/Mod-Compatibility)
-- [Repository & Updates](https://github.com/Fuggschen/DVModManager/wiki/Repository-Updates)
+- [Mod Compatibility](Mod-Compatibility)
+- [Repository & Updates](Repository-Updates)

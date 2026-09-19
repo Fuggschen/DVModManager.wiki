@@ -57,6 +57,6 @@ Arrow buttons between the panels activate/deactivate mods.
 
 ## See Also
 
-- [Managing Mods](https://github.com/Fuggschen/DVModManager/wiki/Managing-Mods)
-- [Mod Groups](https://github.com/Fuggschen/DVModManager/wiki/Mod-Groups)
-- [Profiles Overview](https://github.com/Fuggschen/DVModManager/wiki/Profiles)
+- [Managing Mods](Managing-Mods)
+- [Mod Groups](Mod-Groups)
+- [Profiles Overview](Profiles)

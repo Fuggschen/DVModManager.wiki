@@ -84,5 +84,5 @@ User selects profile -> MainWindowViewModel.ApplyProfileCommand
 
 ## See Also
 
-- [Development Setup](https://github.com/Fuggschen/DVModManager/wiki/Development-Setup)
-- [Contributing Guidelines](https://github.com/Fuggschen/DVModManager/wiki/Contributing)
+- [Development Setup](Development-Setup)
+- [Contributing Guidelines](Contributing)

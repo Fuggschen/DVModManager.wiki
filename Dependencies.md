@@ -31,8 +31,8 @@ If a required mod isn't installed, the detail panel lists each missing dependenc
 
 ## Limitations
 
-- Only already-installed mods are activated. Missing mods are not downloaded automatically (except when applying profiles, see [Profiles Overview](https://github.com/Fuggschen/DVModManager/wiki/Profiles))
+- Only already-installed mods are activated. Missing mods are not downloaded automatically (except when applying profiles, see [Profiles Overview](Profiles))
 
 ## See Also
 
-- [Managing Mods](https://github.com/Fuggschen/DVModManager/wiki/Managing-Mods)
+- [Managing Mods](Managing-Mods)

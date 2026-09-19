@@ -27,9 +27,9 @@ Add these to your `Info.json`:
 - `Description`: shown in the detail panel
 - `Requirements`: list of mod IDs your mod depends on
 
-See [Info.json Reference](https://github.com/Fuggschen/DVModManager/wiki/Info-json-Reference) for the full spec and [Repository & Updates](https://github.com/Fuggschen/DVModManager/wiki/Repository-Updates) for hosting details.
+See [Info.json Reference](Info-json-Reference) for the full spec and [Repository & Updates](Repository-Updates) for hosting details.
 
 ## See Also
 
-- [Info.json Reference](https://github.com/Fuggschen/DVModManager/wiki/Info-json-Reference)
-- [Repository & Updates](https://github.com/Fuggschen/DVModManager/wiki/Repository-Updates)
+- [Info.json Reference](Info-json-Reference)
+- [Repository & Updates](Repository-Updates)

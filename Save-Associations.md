@@ -19,5 +19,5 @@ When you load a save, DVModProfiles compares the save's profile with your active
 
 ## See Also
 
-- [DVModProfiles Overview](https://github.com/Fuggschen/DVModManager/wiki/DVModProfiles)
-- [Profiles Overview](https://github.com/Fuggschen/DVModManager/wiki/Profiles)
+- [DVModProfiles Overview](DVModProfiles)
+- [Profiles Overview](Profiles)

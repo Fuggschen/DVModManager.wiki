@@ -31,5 +31,5 @@ Handy for bulk operations: select a group, then activate or deactivate everythin
 
 ## See Also
 
-- [Managing Mods](https://github.com/Fuggschen/DVModManager/wiki/Managing-Mods)
-- [Profiles Overview](https://github.com/Fuggschen/DVModManager/wiki/Profiles)
+- [Managing Mods](Managing-Mods)
+- [Profiles Overview](Profiles)

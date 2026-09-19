@@ -36,5 +36,5 @@ A "Default" profile is created on first run. It's a fallback if no profile is cr
 
 ## See Also
 
-- [Modpacks](https://github.com/Fuggschen/DVModManager/wiki/Modpacks)
-- [DVModProfiles Overview](https://github.com/Fuggschen/DVModManager/wiki/DVModProfiles)
+- [Modpacks](Modpacks)
+- [DVModProfiles Overview](DVModProfiles)

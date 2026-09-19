@@ -15,24 +15,24 @@ DV Mod Manager is a desktop mod manager for [Derail Valley](https://store.steamp
 
 ## For Users
 
-- [Installation](https://github.com/Fuggschen/DVModManager/wiki/Installation)
-- [Getting Started](https://github.com/Fuggschen/DVModManager/wiki/Getting-Started)
-- [Managing Mods](https://github.com/Fuggschen/DVModManager/wiki/Managing-Mods)
-- [Profiles Overview](https://github.com/Fuggschen/DVModManager/wiki/Profiles)
+- [Installation](Installation)
+- [Getting Started](Getting-Started)
+- [Managing Mods](Managing-Mods)
+- [Profiles Overview](Profiles)
 
 ## For Mod Developers
 
 DV Mod Manager reads the standard UMM `Info.json` format. To also get update checking:
 
-- [Mod Compatibility](https://github.com/Fuggschen/DVModManager/wiki/Mod-Compatibility)
-- [Info.json Reference](https://github.com/Fuggschen/DVModManager/wiki/Info-json-Reference)
-- [Repository & Updates](https://github.com/Fuggschen/DVModManager/wiki/Repository-Updates)
+- [Mod Compatibility](Mod-Compatibility)
+- [Info.json Reference](Info-json-Reference)
+- [Repository & Updates](Repository-Updates)
 
 ## For Contributors
 
-- [Development Setup](https://github.com/Fuggschen/DVModManager/wiki/Development-Setup)
-- [Architecture Overview](https://github.com/Fuggschen/DVModManager/wiki/Architecture)
-- [Contributing Guidelines](https://github.com/Fuggschen/DVModManager/wiki/Contributing)
+- [Development Setup](Development-Setup)
+- [Architecture Overview](Architecture)
+- [Contributing Guidelines](Contributing)
 
 ## System Requirements
 

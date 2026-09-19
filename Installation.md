@@ -32,7 +32,7 @@ Go to the [latest GitHub Release](https://github.com/Fuggschen/DVModManager/rele
 
 On first launch, DV Mod Manager attempts to auto-detect your Derail Valley installation by searching Steam library folders. If detection fails, you can set the path manually in Settings.
 
-The manager creates its data directory on first run. See [App Data & File Locations](https://github.com/Fuggschen/DVModManager/wiki/App-Data).
+The manager creates its data directory on first run. See [App Data & File Locations](App-Data).
 
 ## Updating the Manager
 
@@ -40,4 +40,4 @@ When a new version is available, a notification appears in the status bar. Downl
 
 ## See Also
 
-- [Getting Started](https://github.com/Fuggschen/DVModManager/wiki/Getting-Started)
+- [Getting Started](Getting-Started)

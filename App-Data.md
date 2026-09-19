@@ -41,12 +41,12 @@ Levels: `Debug`, `Information`, `Warning`, `Error`
 
 ## Version Cache
 
-`versions/` stores ZIP archives of previous mod versions. Each mod gets a subdirectory with a `versions.json` manifest and the archived zips. See [Version Archive & Rollback](https://github.com/Fuggschen/DVModManager/wiki/Version-Archive).
+`versions/` stores ZIP archives of previous mod versions. Each mod gets a subdirectory with a `versions.json` manifest and the archived zips. See [Version Archive & Rollback](Version-Archive).
 
 ## Profile Files
 
-Each profile is a JSON file in `profiles/`. File names are sanitized from the profile name. See [Profiles Overview](https://github.com/Fuggschen/DVModManager/wiki/Profiles).
+Each profile is a JSON file in `profiles/`. File names are sanitized from the profile name. See [Profiles Overview](Profiles).
 
 ## See Also
 
-- [Troubleshooting](https://github.com/Fuggschen/DVModManager/wiki/Troubleshooting)
+- [Troubleshooting](Troubleshooting)

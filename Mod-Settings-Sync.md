@@ -20,5 +20,5 @@ If Steam Cloud Sync is enabled, per-profile settings are synced across machines 
 
 ## See Also
 
-- [Profiles Overview](https://github.com/Fuggschen/DVModManager/wiki/Profiles)
-- [DVModProfiles Overview](https://github.com/Fuggschen/DVModManager/wiki/DVModProfiles)
+- [Profiles Overview](Profiles)
+- [DVModProfiles Overview](DVModProfiles)

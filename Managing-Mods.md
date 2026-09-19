@@ -19,7 +19,7 @@ Activating a mod moves its folder from `Mods.inactive` to `Mods`. Deactivating m
 
 **Group activation:** Click a group header to select all mods in the group, then activate.
 
-If a mod has dependencies, they're activated automatically. See [Dependencies](https://github.com/Fuggschen/DVModManager/wiki/Dependencies).
+If a mod has dependencies, they're activated automatically. See [Dependencies](Dependencies).
 
 ## Deactivating Mods
 
@@ -38,7 +38,7 @@ Deactivating a mod does **not** deactivate mods that depend on it.
 
 ### From a modpack
 
-Importing a ZIP modpack installs all bundled mods and applies the profile. See [Modpacks](https://github.com/Fuggschen/DVModManager/wiki/Modpacks).
+Importing a ZIP modpack installs all bundled mods and applies the profile. See [Modpacks](Modpacks).
 
 ## Uninstalling
 
@@ -59,5 +59,5 @@ The `Mods` and `Mods.inactive` folders are watched for changes. If you move or d
 
 ## See Also
 
-- [Dependencies](https://github.com/Fuggschen/DVModManager/wiki/Dependencies)
-- [Mod Groups](https://github.com/Fuggschen/DVModManager/wiki/Mod-Groups)
+- [Dependencies](Dependencies)
+- [Mod Groups](Mod-Groups)

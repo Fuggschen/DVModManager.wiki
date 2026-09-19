@@ -33,5 +33,5 @@ Alternatively, download the mod from the [GitHub release](https://github.com/Fug
 
 ## See Also
 
-- [Save Associations](https://github.com/Fuggschen/DVModManager/wiki/Save-Associations)
-- [Mod Settings Sync](https://github.com/Fuggschen/DVModManager/wiki/Mod-Settings-Sync)
+- [Save Associations](Save-Associations)
+- [Mod Settings Sync](Mod-Settings-Sync)

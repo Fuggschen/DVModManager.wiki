@@ -46,4 +46,4 @@ Keep translations concise (UI space is limited), preserve `{0}`/`{1}` placeholde
 
 ## See Also
 
-- [Contributing Guidelines](https://github.com/Fuggschen/DVModManager/wiki/Contributing)
+- [Contributing Guidelines](Contributing)

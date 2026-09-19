@@ -27,4 +27,4 @@ Look for `Error` and `Warning` entries around the time the issue happened.
 ## Still Stuck?
 
 - [Open a bug report](https://github.com/Fuggschen/DVModManager/issues/new?template=bug_report.yml) with your log file
-- Check the [FAQ](https://github.com/Fuggschen/DVModManager/wiki/FAQ)
+- Check the [FAQ](FAQ)

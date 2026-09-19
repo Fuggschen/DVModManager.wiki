@@ -45,5 +45,5 @@ For the best experience, use GitHub Releases for updates and `HomePage` just as 
 
 ## See Also
 
-- [Info.json Reference](https://github.com/Fuggschen/DVModManager/wiki/Info-json-Reference)
-- [Mod Compatibility](https://github.com/Fuggschen/DVModManager/wiki/Mod-Compatibility)
+- [Info.json Reference](Info-json-Reference)
+- [Mod Compatibility](Mod-Compatibility)

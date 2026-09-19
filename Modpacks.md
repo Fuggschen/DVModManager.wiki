@@ -37,5 +37,5 @@ Mod files in the ZIP are included as-is. Original authors' licenses apply - chec
 
 ## See Also
 
-- [Profiles Overview](https://github.com/Fuggschen/DVModManager/wiki/Profiles)
-- [Save Associations](https://github.com/Fuggschen/DVModManager/wiki/Save-Associations)
+- [Profiles Overview](Profiles)
+- [Save Associations](Save-Associations)

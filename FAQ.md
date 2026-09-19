@@ -22,7 +22,7 @@ Yes. The manager detects the game via Steam's Linux paths. DVModProfiles also su
 
 ### Why does a mod show "No Metadata"?
 
-No `Info.json` in the mod folder (or it's misspelled). The manager can still activate/deactivate it, but dependency resolution and update checking won't work. See [Mod Compatibility](https://github.com/Fuggschen/DVModManager/wiki/Mod-Compatibility).
+No `Info.json` in the mod folder (or it's misspelled). The manager can still activate/deactivate it, but dependency resolution and update checking won't work. See [Mod Compatibility](Mod-Compatibility).
 
 ### Does activating a mod change any files?
 
@@ -47,11 +47,11 @@ Queries the GitHub Releases API and the Nexus Mods GraphQL API.
 Check that:
 - `Repository` in Info.json points to the right GitHub repo
 - `Version` is a valid version string (e.g. `1.1.0`)
-- Your release tag parses to a valid version (see [Repository & Updates](https://github.com/Fuggschen/DVModManager/wiki/Repository-Updates))
+- Your release tag parses to a valid version (see [Repository & Updates](Repository-Updates))
 
 ### Why doesn't my mod show an update? (If you are a normal user)
 
-Contact the mod developer and link him to [Repository & Updates](https://github.com/Fuggschen/DVModManager/wiki/Repository-Updates)
+Contact the mod developer and link him to [Repository & Updates](Repository-Updates)
 
 ## Profiles
 
@@ -60,7 +60,7 @@ Contact the mod developer and link him to [Repository & Updates](https://github.
 - **JSON**: just the profile metadata (mod IDs, versions, states). Will download mods while importing.
 - **ZIP**: self-contained bundle with all mod files. Larger, but works out of the box. Great for custom mods that aren't public.
 
-See [Modpacks](https://github.com/Fuggschen/DVModManager/wiki/Modpacks).
+See [Modpacks](Modpacks).
 
 ### Does applying a profile delete mods?
 

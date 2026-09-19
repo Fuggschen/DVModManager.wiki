@@ -35,7 +35,7 @@ Tags with `-beta` create draft/prerelease releases.
 
 ## Translations
 
-See [Localization](https://github.com/Fuggschen/DVModManager/wiki/Localization) for how to add or update translations.
+See [Localization](Localization) for how to add or update translations.
 
 ## Bug Reports
 
@@ -51,5 +51,5 @@ Contributions are licensed under the [MIT License](https://github.com/Fuggschen/
 
 ## See Also
 
-- [Development Setup](https://github.com/Fuggschen/DVModManager/wiki/Development-Setup)
-- [Architecture Overview](https://github.com/Fuggschen/DVModManager/wiki/Architecture)
+- [Development Setup](Development-Setup)
+- [Architecture Overview](Architecture)
