@@ -1,0 +1,6 @@
+# Local tooling only -- not part of the wiki content (see .git/info/exclude).
+source "https://rubygems.org"
+
+gem "gollum", "~> 6.1"
+gem "webrick"          # no longer bundled with Ruby 3.x, Gollum's server needs it
+gem "wikicloth"        # optional: MediaWiki-syntax support

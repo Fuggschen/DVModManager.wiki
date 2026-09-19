@@ -1,0 +1,3 @@
+# Installed gems and per-machine bundler config -- never commit these.
+vendor/
+.bundle/
