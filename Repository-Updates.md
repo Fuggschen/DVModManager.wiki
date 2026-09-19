@@ -39,7 +39,7 @@ Set `HomePage` to the Nexus page URL:
 
 The manager queries the Nexus GraphQL API for version info but can't auto-download (the API doesn't provide direct URLs). It opens the Nexus page in the browser instead.
 
-Also make sure to actually update the file's version number when updating the file on Nexus Mods.
+Ensure that your file uploads on Nexus actually set a new version for both the mod and file version for the update check to work correctly.
 
 For the best experience, use GitHub Releases for updates and `HomePage` just as an informational link.
 

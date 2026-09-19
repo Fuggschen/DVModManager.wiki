@@ -18,23 +18,23 @@ Mods/
 
 | Field | Type | Description |
 |-------|------|-------------|
-| `Id` | string | Unique identifier.  |
-| `DisplayName` | string | Name shown in the mod list. |
-| `Version` | string | Current version. Must be parseable as `System.Version` (e.g. `1.0.0`) for update checking. |
+| `Id` | `string` | Unique identifier.  |
+| `DisplayName` | `string` | Name shown in the mod list. |
+| `Version` | `string` | Current version. Must be parseable as `System.Version` (e.g. `1.0.0`) for update checking. |
 
 ## Optional Fields
 
 | Field | Type | Description |
 |-------|------|-------------|
-| `Author` | string | Author name |
-| `Description` | string | Short description, shown in the detail panel |
-| `Requirements` | string[] | Mod IDs this mod depends on (see format below) |
-| `LoadAfter` | string[] | Load order hints for UMM. |
-| `AssemblyName` | string | DLL file name (UMM entry point) |
-| `EntryMethod` | string | Namespace-qualified init method for UMM |
-| `ManagerVersion` | string | Minimum UMM version. 0.27.2+ required |
-| `HomePage` | string | Web page URL. Used for Nexus update checking if it matches `nexusmods.com/derailvalley/mods/<id>`. |
-| `Repository` | string | GitHub repo URL or `repository.json` URL for update checking. See [Repository & Updates](Repository-Updates). |
+| `Author` | `string` | Author name |
+| `Description` | `string` | Short description, shown in the detail panel |
+| `Requirements` | `string[]` | Mod IDs this mod depends on (see format below) |
+| `LoadAfter` | `string[]` | Load order hints for UMM. |
+| `AssemblyName` | `string` | DLL file name (UMM entry point) |
+| `EntryMethod` | `string` | Namespace-qualified init method for UMM |
+| `ManagerVersion` | `string` | Minimum UMM version. 0.27.2+ required |
+| `HomePage` | `string` | Web page URL. Used for Nexus update checking if it matches `nexusmods.com/derailvalley/mods/<id>`. |
+| `Repository` | `string` | GitHub repo URL or `repository.json` URL for update checking. See [Repository & Updates](Repository-Updates). |
 
 ## Requirements Format
 

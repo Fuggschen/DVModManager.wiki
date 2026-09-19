@@ -4,10 +4,10 @@ DVModProfiles is an in-game companion mod for Derail Valley. It integrates with 
 
 ## What It Does
 
-- Adds a "Mod Profile" row to the save menu, showing which profile each save was created with
-- Warns when loading a save whose profile differs from the current mods
-- Syncs profiles and mod settings via Steam Cloud (optional)
-- Captures and restores per-profile UMM mod settings automatically
+- Adds a "Mod Profile" row to the save menu, allowing you to select which profile should be associated with that save game
+- Warns when loading a save whose profile differs from the current active profile
+- Syncs profiles and mod settings via Steam Cloud by default (can be disabled in the mod's settings)
+- Captures and restores per-profile UMM mod settings when you load the save file
 
 ## Requirements
 
@@ -25,7 +25,7 @@ Alternatively, download the mod from the [GitHub release](https://github.com/Fug
 
 | Setting | Default | Description |
 |---------|---------|-------------|
-| Sync profiles through Steam Cloud | On | Syncs profile data via Steam Cloud when available |
+| Sync profiles through Steam Cloud | On | Syncs profile/settings data via Steam Cloud when available |
 
 ## Compatibility
 

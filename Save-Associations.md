@@ -4,11 +4,11 @@ DVModProfiles links Derail Valley save games to DV Mod Manager profiles, so you 
 
 ## How It Works
 
-With DVModProfiles installed, the save and load menus show a **Mod Profile** row for each save slot. It displays the name of the DV Mod Manager profile that was active when the save was created.
+With DVModProfiles installed, the save and load menus show a **Mod Profile** row for each save slot. It allows you to select the profile that should be associated with that save game.
 
 ### Saving
 
-DVModProfiles records the active profile name in the save's session data (`GameData`).
+DVModProfiles records the associated profile name in the save's session data (`GameData`).
 
 ### Loading
 

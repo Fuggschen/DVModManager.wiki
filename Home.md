@@ -7,10 +7,11 @@ DV Mod Manager is a desktop mod manager for [Derail Valley](https://store.steamp
 - Two-panel mod layout: available mods on the left, active mods on the right, with drag-and-drop
 - Automatic dependency resolution when activating mods
 - Update checking via GitHub Releases and Nexus Mods
-- Version archiving and rollback
-- Save/restore mod configurations as profiles, export as ZIP modpacks
+- Version archival and rollback
+- Save/restore mod configurations as profiles
+- Export, share, and import profiles as ZIP modpacks
 - Visual mod grouping per panel
-- Companion mod (DVModProfiles) for save-game associations and Steam Cloud sync
+- Companion mod (DVModProfiles) for save-game settings associations and Steam Cloud sync of settings and profiles
 - English, German, French, and Chinese (TBD) localization
 
 ## For Users
@@ -22,7 +23,10 @@ DV Mod Manager is a desktop mod manager for [Derail Valley](https://store.steamp
 
 ## For Mod Developers
 
-DV Mod Manager reads the standard UMM `Info.json` format. To also get update checking:
+DV Mod Manager reads the standard Unity Mod Manager `Info.json` format.
+
+To make DV Mod Manager's update process read your mod correctly, please refer to
+the following:
 
 - [Mod Compatibility](Mod-Compatibility)
 - [Info.json Reference](Info-json-Reference)

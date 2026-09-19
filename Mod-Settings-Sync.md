@@ -16,7 +16,7 @@ When a profile is applied, saved `Settings.xml` content is restored for each mod
 
 ## Steam Cloud
 
-If Steam Cloud Sync is enabled, per-profile settings are synced across machines with the profile data.
+If Steam Cloud Sync is enabled, per-profile settings and your DV Mod Manager profiles are synced across machines with the profile data. When setting up the DV Mod Manager for the first time on a new machine, launch the game once with the companion mod installed and then quit to synchronize your DV Mod Manager profiles. All your synchronized profiles from your other PC should now be available to select in DVMM.
 
 ## See Also
 

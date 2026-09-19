@@ -20,10 +20,13 @@ The manager scans `Derail Valley/Mods/` and `Derail Valley/Mods.inactive/`. For 
 
 ## Optional: Enable Update Checking
 
-Add these to your `Info.json`:
+Add at least one or both of these to your `Info.json`:
 
 - `Repository`: GitHub `repository.json` URL
 - `HomePage`: Nexus Mods Page
+
+Optionally, to provide the best experience for users you should also include:
+
 - `Description`: shown in the detail panel
 - `Requirements`: list of mod IDs your mod depends on
 
