@@ -27,18 +27,38 @@ Select in the Active panel and click the left arrow, or drag from Active to Avai
 
 Deactivating a mod does **not** deactivate mods that depend on it.
 
+If `Mods.inactive` already holds a leftover folder with the same name, it is kept under a new name instead of being overwritten.
+
+## Enabling and Disabling In-Game
+
+Unity Mod Manager has its own on/off switch per mod, stored in its `Params.xml`. A mod that is switched off there stays in the `Mods` folder but isn't loaded. Such mods show an **OFF IN-GAME** badge in the Active panel.
+
+To change it without starting the game:
+
+1. Select an active mod
+2. The detail panel shows **In-game: enabled** or **In-game: disabled**
+3. Click **Disable in-game** or **Enable in-game**
+
+This has the same effect as ticking the box in UMM's in-game window. It only works while the game is closed.
+
 ## Installing Mods
 
 ### From a ZIP
 
 1. Click **Install** (green button between panels), or drag a ZIP onto the window
 2. The ZIP is extracted and the mod root is located (looks for `Info.json` at the root or one level deep)
-3. If the mod is already installed, the current version is archived first
+3. If the mod is already installed, the current version is archived first. Files the mod created itself, like its `Settings.xml`, are kept
 4. The mod appears in the Available panel (or Active panel if dropped there)
 
 ### From a modpack
 
 Importing a ZIP modpack installs all bundled mods and applies the profile. See [Modpacks](Modpacks).
+
+## Updating
+
+Updates are prepared next to the installed version and only swapped in once complete. If an update fails, the old version stays in place. Files the mod created itself, like UMM's `Settings.xml`, are carried over, so your mod settings survive updates.
+
+See [Repository & Updates](Repository-Updates) for where updates come from.
 
 ## Uninstalling
 
@@ -51,7 +71,7 @@ To keep a mod without loading it, deactivate it instead.
 
 ## Safety Lock
 
-All mod operations are disabled while Derail Valley is running. The status bar shows a green indicator.
+All mod operations are disabled while Derail Valley is running. The status bar shows a green indicator. On Linux this also works when the game runs under Proton or Wine.
 
 ## External Changes
 
@@ -61,3 +81,4 @@ The `Mods` and `Mods.inactive` folders are watched for changes. If you move or d
 
 - [Dependencies](Dependencies)
 - [Mod Groups](Mod-Groups)
+- [Version Archive & Rollback](Version-Archive)
