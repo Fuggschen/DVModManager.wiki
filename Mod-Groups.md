@@ -14,6 +14,8 @@ Click "**+ Group**" at the top of a mod panel
 
 **Multi-select:** Check multiple mods, then drag any one of them. All checked mods move together.
 
+**Remove from a group:** Drag the mod onto an ungrouped mod or empty space in the same panel.
+
 ## Renaming and Deleting
 
 - Click the pencil icon on a group header to rename it
@@ -25,9 +27,13 @@ Click a group header to toggle.
 
 ## Selecting via Groups
 
-Click a group header to select all mods in it.
+Click a group header to select all mods in it. **Ctrl+click** a group header to add its mods to the current selection, or remove them if they are all already selected.
 
 Handy for bulk operations: select a group, then activate or deactivate everything in it.
+
+## Dragging a Group
+
+Drag a group header to the other panel to activate or deactivate every mod in that group. Dropping a group header in its own panel does nothing.
 
 ## See Also
 
