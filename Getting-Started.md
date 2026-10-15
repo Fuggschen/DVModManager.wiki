@@ -28,7 +28,7 @@ Arrow buttons between the panels activate/deactivate mods.
 
 - **Game indicator**: green dot when Derail Valley is running (mod operations are locked)
 - **Status message**: current operation or last action result
-- **Version**: app version, clickable update link when a new release is available
+- **Version**: app version. When a new release is available, click it to update DV Mod Manager. See [Updating the Manager](Installation#updating-the-manager)
 
 ## Installing Your First Mod
 
@@ -37,7 +37,7 @@ Arrow buttons between the panels activate/deactivate mods.
 3. The mod appears in the Available Mods panel
 4. Select it and click **Activate** (right arrow), or drag it to the Active panel
 5. If the mod has dependencies, they're activated automatically
-6. Launch Derail Valley - the mod is loaded by Unity Mod Manager
+6. Launch Derail Valley. The mod is loaded by Unity Mod Manager (see [Mod Loader (UMM)](Mod-Loader) if it isn't installed yet)
 
 ## Mod States
 
@@ -49,11 +49,18 @@ Arrow buttons between the panels activate/deactivate mods.
 | Orange | Missing Dependency | A required mod is not installed |
 | Gray (muted) | No Metadata | No `Info.json` found |
 
+An active mod can also show an **OFF IN-GAME** badge. The mod is in the `Mods` folder but disabled in Unity Mod Manager, so it isn't loaded. See [Enabling and Disabling In-Game](Managing-Mods#enabling-and-disabling-in-game).
+
 ## Drag and Drop
 
 - Drop a ZIP on the **Active panel**: installs and activates
 - Drop a ZIP on the **Available panel**: installs without activating
 - Drop a `.json` profile file: imports the profile
+- Drag mods between the panels to activate or deactivate them. Check several mods first to drag them together
+- Drag a group header to the other panel to move every mod in that group
+- The mod lists scroll with the mouse wheel while you drag
+
+**Ctrl+click** a mod to add it to the selection or remove it without clearing the others.
 
 ## See Also
 
