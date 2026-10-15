@@ -24,13 +24,17 @@ Select a mod in either panel. The detail panel shows a **Version History** list 
 2. In the version history, click **Rollback** next to the version you want
 3. The current version is archived (if not already), then the selected version is extracted
 
-Rollback uses local archives only, no downloads.
+Rollback uses local archives only, no downloads. Files the mod created itself, like its `Settings.xml`, are kept.
+
+## Deleting a Cached Version
+
+Click the 🗑 button next to a version in the version history and confirm. You can't roll back to that version afterwards.
 
 ## Cache Management
 
 ### Size limit
 
-Default max size is 5 GB. Change `MaxCacheSizeBytes` in Settings Reference.
+Default max size is 5 GB. Change it with **Max version cache size (GB)** in [Settings](Settings).
 
 ### Pruning
 
@@ -38,4 +42,9 @@ When the cache exceeds the limit, the oldest archives are deleted first. Pruning
 
 ### Disabling archiving
 
-Set `EnableVersionArchiving` to `false` in settings. Existing archives are kept but no new ones are created.
+Turn off **Archive versions for rollback** in [Settings](Settings). Existing archives are kept but no new ones are created.
+
+## See Also
+
+- [Managing Mods](Managing-Mods)
+- [Settings Reference](Settings)
