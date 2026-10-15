@@ -21,6 +21,7 @@
 - [Mod Settings Sync](Mod-Settings-Sync)
 
 **Settings & Configuration**
+- [Settings Reference](Settings)
 - [App Data & File Locations](App-Data)
 - [Localization](Localization)
 
