@@ -3,6 +3,7 @@
 **Getting Started**
 - [Installation](Installation)
 - [Getting Started](Getting-Started)
+- [Mod Loader (UMM)](Mod-Loader)
 
 **Mod Management**
 - [Managing Mods](Managing-Mods)
