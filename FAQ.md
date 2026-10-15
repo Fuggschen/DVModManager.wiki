@@ -10,13 +10,21 @@ Yes. It reads the same `Info.json` format and uses the same `Mods/` / `Mods.inac
 
 Yes. Both operate on the same folders. DV Mod Manager watches for external changes, so mods moved by other tools are detected automatically.
 
+### Do I still need the UMM installer?
+
+No. DV Mod Manager installs, updates, and removes the Unity Mod Manager loader itself. See [Mod Loader (UMM)](Mod-Loader).
+
+### How do I update DV Mod Manager?
+
+Click the version number in the status bar when an update is available. See [Updating the Manager](Installation#updating-the-manager).
+
 ### Does it work on Linux?
 
 Yes. Built with Avalonia UI (cross-platform), published as a self-contained Linux x64 binary.
 
 ### Does it work with Derail Valley on Proton?
 
-Yes. The manager detects the game via Steam's Linux paths. DVModProfiles also supports Proton/Wine path resolution.
+Yes. The manager detects the game via Steam's Linux paths and recognizes when it runs under Proton or Wine, so mod changes are locked while you play. DVModProfiles also supports Proton/Wine path resolution.
 
 ## Mod Management
 
@@ -31,6 +39,10 @@ No. It just moves the folder from `Mods.inactive/` to `Mods/`.
 ### What if I delete a mod folder while the manager is open?
 
 It will be detected and removes it from the list.
+
+### Do mod updates reset my mod settings?
+
+No. Files a mod created itself, like its `Settings.xml`, are kept on update, reinstall, and rollback.
 
 ### Can I install mods while the game is running?
 
