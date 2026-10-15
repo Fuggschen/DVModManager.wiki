@@ -25,7 +25,9 @@ The recipient can import it directly without downloading anything else.
 
 ## Importing
 
-Open **Manage Profiles** and click **Import**
+Open **Manage Profiles** and click **Import**, or use the **Install** button with a modpack ZIP.
+
+Before anything is installed, a preview lists every mod with its state on this machine (Active, Inactive, Not Installed). Untick mods you don't want. The preview also shows a security warning (see below). See [Importing a Profile](Profiles#importing-a-profile).
 
 ## Security
 
