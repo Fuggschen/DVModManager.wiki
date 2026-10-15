@@ -44,7 +44,7 @@ the following:
 |---|---------|-------|
 | OS | Windows 10+ (x64) | Any modern distro (x64) |
 | Runtime | None (self-contained) | None (self-contained) |
-| Game | Derail Valley on Steam | Derail Valley on Steam (native or Proton) |
+| Game | Derail Valley on Steam | Derail Valley on Steam (via Proton) |
 
 ## Links
 
