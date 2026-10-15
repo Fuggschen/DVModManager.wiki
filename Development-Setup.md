@@ -2,7 +2,8 @@
 
 ## Prerequisites
 
-- [.NET 8 SDK](https://dotnet.microsoft.com/download/dotnet/8.0)
+- [.NET 8 SDK](https://dotnet.microsoft.com/download/dotnet/8.0) (the app targets `net8.0`)
+- A .NET SDK that reads `.slnx` solution files (9.0.200 or newer) if you build the solution. CI uses the 10.0 SDK next to the 8.0 runtime
 - Git
 
 ## Clone
@@ -33,6 +34,18 @@ dotnet build DVModManager.slnx
 
 Output: `DVModManager/bin/Release/net8.0/<rid>/publish/`
 
+The publish output is a single executable. Builds for `linux-x64` (or any build on Linux without a runtime identifier) define `LOADER_DEFAULT_ASSEMBLY`, which makes Assembly the default [loader injection method](Mod-Loader#injection-method). Windows builds default to Doorstop.
+
+## Tests
+
+Tests live in `DVModManager.Tests` (xUnit) and are part of `DVModManager.slnx`:
+
+```bash
+dotnet test DVModManager.slnx
+```
+
+CI runs them on Windows and Linux for pushes to `main` and `beta` and for pull requests, and posts the results as a check.
+
 ## Building DVModProfiles
 
 DVModProfiles targets .NET Framework 4.8 and needs references to Derail Valley's game assemblies:
@@ -58,7 +71,7 @@ See `DVModProfiles/README.md` for packaging and debug deploy scripts.
 
 ```
 DVModManager/
-  DVModManager.slnx          Solution (desktop app only)
+  DVModManager.slnx          Solution (desktop app + tests)
   DVModManager/
     DVModManager.csproj       Project file (net8.0)
     Program.cs                Entry point
@@ -68,8 +81,10 @@ DVModManager/
     ViewModels/               MVVM view models
     Views/                    Avalonia XAML views
     Converters/               XAML value converters
-    Helpers/                  Utility classes
+    Helpers/                  Utility classes (incl. UMM loader install helpers)
     Resources/                Localization CSV
+    Assets/                   Application icon
+  DVModManager.Tests/         xUnit tests, mirrors the app's folders
 
 DVModProfiles/
   DVModProfiles.slnx          Separate solution
