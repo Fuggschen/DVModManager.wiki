@@ -26,7 +26,13 @@ Every service has an `I*Service` interface.
 | `INexusModsService` | Query Nexus Mods GraphQL API |
 | `IUpdateService` | Orchestrate update checks (GitHub then Nexus) |
 | `ILocalizationService` | CSV-based i18n with live switching |
-| `IDialogService` | File pickers, confirmation dialogs |
+| `IDialogService` | File pickers, confirmation dialogs, import preview |
+| `IStorageMoveService` | Validate and move the storage folder (copy, then delete) |
+| `IManagerUpdateService` | Download and swap in a new DV Mod Manager executable |
+| `IUmmLoaderService` | Install, update, uninstall the UMM loader (Doorstop or Assembly) |
+| `IUmmPayloadService` | Download, validate, and cache UMM loader packages |
+| `IUmmReleaseFeedService` | Read UMM's official release feeds |
+| `IUmmParamsService` | Read and write the per-mod enabled flag in UMM's `Params.xml` |
 
 ## Key Data Flows
 
@@ -50,6 +56,10 @@ User clicks Activate -> MainWindowViewModel.ActivateModCommand
   -> AutoActivateDependenciesAsync runs BFS on Requirements
 ```
 
+### Install, Update, Rollback
+
+Every operation that replaces a mod folder extracts into a staging folder next to the target first, then swaps it in. The previous folder is kept as a backup until the swap succeeded. Files present in the old folder but not in the new version (for example UMM's `Settings.xml`) are copied over. Zip entries are extracted one by one with normalized separators and a check that blocks paths outside the target folder.
+
 ### Profile Application
 
 ```
@@ -64,9 +74,11 @@ User selects profile -> MainWindowViewModel.ApplyProfileCommand
 | Concern | Windows | Linux |
 |---------|---------|-------|
 | Game detection | Registry + Steam VDF | `~/.steam/steam` + `~/.local/share/Steam` |
+| Running game detection | Process name | Process name, incl. Proton/Wine |
 | Open URL/folder | `Process.Start` with `UseShellExecute` | `xdg-open` |
 | Info.json case | Exact match | Case-insensitive fallback |
-| App data | `%APPDATA%` | `$XDG_CONFIG_HOME` or `~/.config` |
+| App data | `%APPDATA%` | `$XDG_CONFIG_HOME` (if absolute) or `~/.config` |
+| Default UMM loader method | Doorstop | Assembly (`LOADER_DEFAULT_ASSEMBLY`) |
 | Drag-and-drop | STA thread | Works natively |
 
 ## External Integrations
@@ -74,9 +86,12 @@ User selects profile -> MainWindowViewModel.ApplyProfileCommand
 | Integration | Library | Purpose |
 |-------------|---------|---------|
 | GitHub API | Octokit 14.0.0 | Query releases, download assets |
+| UMM release feed | HttpClient | Find and download the UMM loader |
 | Nexus Mods | HttpClient + GraphQL | Query mod versions |
 | Steam | Registry + VDF parsing | Game detection |
 | Steam launch | `steam://launch/588030/dialog` | Start game button |
+
+HTTP clients come from `IHttpClientFactory` as named clients, registered in `App.axaml.cs`.
 
 ## Logging
 
