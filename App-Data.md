@@ -7,18 +7,20 @@
 | Windows | `%APPDATA%\DVModManager\` |
 | Linux | `$XDG_CONFIG_HOME/DVModManager/` (usually `~/.config/DVModManager/`) |
 
-`settings.json` always lives here. Everything else is stored under the `StoragePath` setting, which defaults to this same directory. Change it via Settings if needed.
+`settings.json` and `logs/` always live here. `versions/`, `downloads/`, and `profiles/` are stored under the `StoragePath` setting, which defaults to this same directory. Changing it in [Settings](Settings#moving-the-storage-folder) moves those folders for you.
 
 ## Directory Structure
 
 ```
 DVModManager/
   settings.json
+  settings.json.<date>-<time>.bak   (only after an unreadable settings file)
   logs/
     dvmm-YYYY-MM-DD.log
   downloads/
     <ModId>/
       <version>.zip
+    umm/                              (Unity Mod Manager loader packages)
   versions/
     <ModId>/
       versions.json
@@ -42,6 +44,10 @@ Levels: `Debug`, `Information`, `Warning`, `Error`
 ## Version Cache
 
 `versions/` stores ZIP archives of previous mod versions. Each mod gets a subdirectory with a `versions.json` manifest and the archived zips. See [Version Archive & Rollback](Version-Archive).
+
+## Loader Cache
+
+`downloads/umm/` holds the Unity Mod Manager loader packages DV Mod Manager downloaded. See [Mod Loader (UMM)](Mod-Loader).
 
 ## Profile Files
 
@@ -92,5 +98,6 @@ The profile associated with a save is stored in the save's own session data unde
 
 ## See Also
 
+- [Settings Reference](Settings)
 - [Troubleshooting](Troubleshooting)
 - [DVModProfiles Overview](DVModProfiles)
