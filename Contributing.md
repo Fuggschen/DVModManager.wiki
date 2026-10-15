@@ -20,6 +20,7 @@
 - Always create an `I*Service` interface alongside the implementation
 - Keep views declarative, logic in ViewModels
 - All user-visible strings go through localization (`Resources/strings.csv`)
+- Add or update tests in `DVModManager.Tests` for changed behavior, and run `dotnet test DVModManager.slnx` before opening a PR
 
 
 ## Releasing
