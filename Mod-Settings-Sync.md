@@ -8,7 +8,12 @@ Many UMM mods store their config in `Settings.xml` files within their mod folder
 
 ## Auto-Capture
 
-When you switch profiles, DVModProfiles saves the current `Settings.xml` content for each active mod under the outgoing profile name.
+While a save is loaded, DVModProfiles saves the current `Settings.xml` content of each mod under that save's profile. This happens when UMM saves its settings (for example with the Save button in UMM's window) and when you leave the game world for the main menu.
+
+Settings are not captured when:
+
+- The save's profile has no settings association yet
+- DV Mod Manager has a different profile applied than the save's profile. The game log then shows a warning
 
 ## Restoration
 
