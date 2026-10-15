@@ -1,6 +1,6 @@
 # Mod Compatibility
 
-DV Mod Manager works with all Unity Mod Manager mods out of the box. Unity Mod Manager is the actual mod loader, DV Mod Manager just a mod manager.
+DV Mod Manager works with all Unity Mod Manager mods out of the box. Unity Mod Manager is the actual mod loader, DV Mod Manager only manages the mods and can install the loader for you. See [Mod Loader (UMM)](Mod-Loader).
 
 ## How Mods Are Discovered
 
