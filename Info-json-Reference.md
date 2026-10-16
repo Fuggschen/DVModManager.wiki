@@ -67,7 +67,7 @@ Each entry in `Requirements`:
   "AssemblyName": "MyAwesomeMod.dll",
   "EntryMethod": "MyAwesomeMod.Main.Load",
   "HomePage": "https://www.nexusmods.com/derailvalley/mods/69420",
-  "Repository": "https://github.com/MyName/DV-MyAwesomeMod"
+  "Repository": "https://raw.githubusercontent.com/YourName/YourMod/refs/heads/main/repository.json"
 }
 ```
 
