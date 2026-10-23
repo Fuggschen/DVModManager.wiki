@@ -43,7 +43,7 @@ Both methods follow UMM's own installer, including its file layout and backup na
 
 ## Where the Loader Comes From
 
-The loader package is downloaded on demand from UMM's official update feed. Nothing from UMM ships inside DV Mod Manager.
+The loader package is downloaded on demand from UMM's official update feed. DV Mod Manager does not directly package any code from UMM.
 
 - Downloaded packages are cached in `downloads/umm/` under the [storage folder](App-Data), so a reinstall works offline once cached.
 - Before installing, the package is checked for the full set of UMM files. Patch-only packages are rejected.
@@ -55,7 +55,8 @@ If the download fails (for example when offline with an empty cache), DV Mod Man
 
 ## Credits
 
-The loader is UMM's own work (MIT). The Doorstop method uses [UnityDoorstop](https://github.com/NeighTools/UnityDoorstop) (LGPL-2.1), shipped as part of UMM's packages.
+- [UnityModManager is used under the MIT license, Copyright (C) 2018 newman55](https://github.com/newman55/unity-mod-manager?tab=MIT-1-ov-file)
+- [UnityDoorstop is used under LGPL-2.1, Copyright (C) 1991, 1999 Free Software Foundation, Inc.](https://github.com/NeighTools/UnityDoorstop?tab=LGPL-2.1-1-ov-file)
 
 ## See Also
 
