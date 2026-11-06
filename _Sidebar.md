@@ -4,6 +4,7 @@
 - [Installation](Installation)
 - [Getting Started](Getting-Started)
 - [Mod Loader (UMM)](Mod-Loader)
+- [Mono Runtime Patch](Mono-Runtime)
 
 **Mod Management**
 - [Managing Mods](Managing-Mods)

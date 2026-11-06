@@ -33,6 +33,7 @@ Every service has an `I*Service` interface.
 | `IUmmPayloadService` | Download, validate, and cache UMM loader packages |
 | `IUmmReleaseFeedService` | Read UMM's official release feeds |
 | `IUmmParamsService` | Read and write the per-mod enabled flag in UMM's `Params.xml` |
+| `IMonoRuntimeService` | Install, restore, and identify (by SHA-256) the game's Mono runtime DLL |
 
 ## Key Data Flows
 
@@ -87,6 +88,7 @@ User selects profile -> MainWindowViewModel.ApplyProfileCommand
 |-------------|---------|---------|
 | GitHub API | Octokit 14.0.0 | Query releases, download assets |
 | UMM release feed | HttpClient | Find and download the UMM loader |
+| geluk/mono release feed | HttpClient | Find and download patched Mono runtime builds |
 | Nexus Mods | HttpClient + GraphQL | Query mod versions |
 | Steam | Registry + VDF parsing | Game detection |
 | Steam launch | `steam://launch/588030/dialog` | Start game button |

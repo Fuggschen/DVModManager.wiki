@@ -16,6 +16,12 @@
 - Without internet and without a cached package, DV Mod Manager asks for a UMM package `.zip`. Download one from the [Unity Mod Manager](https://github.com/newman55/unity-mod-manager) project and select it
 - Details are in the log file
 
+## Game Crashes With "Unexpected mark stack overflow"
+
+This is a bug in the Mono runtime of Unity 2019.4.40f1. Install the patched runtime from **Settings** > **Mono Runtime**. See [Mono Runtime Patch](Mono-Runtime).
+
+If the crash comes back after a game update or a Steam file verification, the original runtime was put back. Install the patch again.
+
 ## Update Check Failures
 
 - **Invalid version**: `Version` in Info.json must be a valid `System.Version` (e.g. `1.0.0`). Strings like `"beta"` won't parse.

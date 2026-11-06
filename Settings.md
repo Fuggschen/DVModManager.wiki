@@ -25,6 +25,10 @@ Where version archives, downloads, and profiles are kept. See [Moving the Storag
 
 Install method, status, and install/uninstall buttons for the Unity Mod Manager loader. See [Mod Loader (UMM)](Mod-Loader).
 
+### Mono Runtime
+
+Status, **Build** choice, and install/restore buttons for the patched Mono runtime that fixes the "Unexpected mark stack overflow" crash. See [Mono Runtime Patch](Mono-Runtime).
+
 ## Moving the Storage Folder
 
 When you pick a new storage folder and click **Save**, DV Mod Manager moves `versions/`, `downloads/`, and `profiles/` to it.
@@ -49,6 +53,7 @@ All settings are stored in `settings.json` in the [data directory](App-Data). Yo
 | `EnableVersionArchiving` | `true` | Archive versions for rollback |
 | `MaxCacheSizeBytes` | `5368709120` (5 GB) | Max version cache size (GB) |
 | `UmmLoaderMethod` | `Doorstop` (Windows build), `Assembly` (Linux build) | Injection method |
+| `MonoRuntimeChannel` | `Standard` | Build (Mono Runtime) |
 | `ModGroups` | Empty | No, see [Mod Groups](Mod-Groups) |
 | `CollapsedGroupIdsAvailable` / `CollapsedGroupIdsActive` | Empty | No, remembers collapsed groups |
 
@@ -60,3 +65,4 @@ All settings are stored in `settings.json` in the [data directory](App-Data). Yo
 
 - [App Data & File Locations](App-Data)
 - [Mod Loader (UMM)](Mod-Loader)
+- [Mono Runtime Patch](Mono-Runtime)

@@ -5,6 +5,7 @@ DV Mod Manager is a desktop mod manager for [Derail Valley](https://store.steamp
 ## Features
 
 - Installs and updates the Unity Mod Manager loader, no separate UMM installer needed
+- Installs a patched Mono runtime that fixes the "Unexpected mark stack overflow" game crash
 - Two-panel mod layout: available mods on the left, active mods on the right, with drag-and-drop
 - Automatic dependency resolution when activating mods
 - Update checking via GitHub Releases and Nexus Mods

@@ -21,6 +21,7 @@ DVModManager/
     <ModId>/
       <version>.zip
     umm/                              (Unity Mod Manager loader packages)
+    mono/                             (patched Mono runtime builds)
   versions/
     <ModId>/
       versions.json
@@ -48,6 +49,8 @@ Levels: `Debug`, `Information`, `Warning`, `Error`
 ## Loader Cache
 
 `downloads/umm/` holds the Unity Mod Manager loader packages DV Mod Manager downloaded. See [Mod Loader (UMM)](Mod-Loader).
+
+`downloads/mono/` holds the patched Mono runtime builds. See [Mono Runtime Patch](Mono-Runtime).
 
 ## Profile Files
 
