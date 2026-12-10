@@ -29,7 +29,7 @@ Alternatively, download the mod from the [GitHub release](https://github.com/Fug
 
 ## Compatibility
 
-- Client-side only, doesn't affect multiplayer
+- Client-side only, with an optional multiplayer integration for synchronization
 
 ## See Also
 
