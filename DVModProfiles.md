@@ -29,9 +29,10 @@ Alternatively, download the mod from the [GitHub release](https://github.com/Fug
 
 ## Compatibility
 
-- Client-side only, with an optional multiplayer integration for synchronization
+- Client-side only, with an [optional multiplayer integration for synchronization](Multiplayer-Settings-Sync)
 
 ## See Also
 
 - [Save Associations](Save-Associations)
 - [Mod Settings Sync](Mod-Settings-Sync)
+- [Multiplayer Settings Sync](Multiplayer-Settings-Sync)
