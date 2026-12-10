@@ -14,6 +14,10 @@ Regardless of your choice, upon disconnecting from the server your original UMM 
 
 Your selection can be updated at any time from the MP server browser or in DVModProfiles' UMM settings.
 
+## Opting Out
+
+Some mods might have settings that the host does not want to share. DVModProfiles makes the opinionated choice to always exclude Multiplayer as its settings contain host-specific information and passwords that should not be shared. The host can opt to exclude any other mods that they may not want clients to receive settings for in the same way via the UMM settings menu.
+
 ## See Also
 
 - [Profiles Overview](Profiles)
