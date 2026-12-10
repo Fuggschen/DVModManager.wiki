@@ -19,6 +19,7 @@
 - [DVModProfiles Overview](DVModProfiles)
 - [Save Associations](Save-Associations)
 - [Mod Settings Sync](Mod-Settings-Sync)
+- [Multiplayer Settings Sync](Multiplayer-Settings-Sync)
 
 **Settings & Configuration**
 - [Settings Reference](Settings)
