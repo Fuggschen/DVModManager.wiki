@@ -25,7 +25,7 @@ Create a `repository.json` file in the root of your project.
 }
 ```
 
-Create GithHub releases with `.zip` assets and version tag. The manager reads the releases.json, parses the version and downloads the newest release from the given URL.
+Create GithHub releases with `.zip` assets and version tag. The manager reads `repository.json`, parses the version and downloads the newest release from the given URL.
 
 ## Option 2: Nexus Mods
 
